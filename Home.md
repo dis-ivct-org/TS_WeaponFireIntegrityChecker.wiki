@@ -9,4 +9,4 @@ The folder RuntimeConfig contains the required configuration to run the testcase
 More information on this subject can be found in the wiki (https://github.com/dis-ivct-org/IVCT_Runtime/wiki)
 
 ## TS_WeaponFireIntegrityChecker
-This project contains the main testing logic. This project contains dependencies to the models-encoders and msg134-ivct-framework projects.
+This project contains the main testing logic. This project contains dependencies to the models-encoders and dis-ivct-framework projects.
