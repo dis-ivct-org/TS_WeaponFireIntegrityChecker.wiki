@@ -9,6 +9,10 @@ gradlew install
 The same steps then need to be performed for the Models & Encoders project, available at https://github.com/dis-ivct-org/Models-Encoders
 
 Make sure your gradle files point to the correct path for open-dis libraries.
+In TS_WeaponFireIntegrityChecker/TS_DisWeaponFireIntegrityChecker/TS_DisWeaponFireIntegrityChecker.gradle and TS_WeaponFireIntegrityChecker/DisWeaponFireSut/DisWeaponFireSut.gradle :
+
+compile files ("\\YOUR_PATH_HERE\\openDis\\open-dis_4.16.jar")
+compile files ("\\YOUR_PATH_HERE\\openDis\\dis-enums_1.1.jar")
 
  - It is important to copy and paste the TS/IVCT_Runtime contents to the IVCT_Framework/RuntimeConfig folder without overwriting.
  - Copy also the contents of TS\_WeaponFireIntegrityChecker/build/install/TS\_WeaponFireIntegrityChecker/ folder IVCT\_Framework\_RuntimeConfig/TestSuites/
